@@ -1,5 +1,7 @@
 # Blood Bank Management System
 
+**Live demo:** https://shehab1-coding.github.io/blood-bank-management-system/ (data features need the back-end API running)
+
 A front-end web app for managing a blood bank: donors, blood inventory,
 requests, alerts and settings, with a dashboard that shows the overall
 status at a glance.
